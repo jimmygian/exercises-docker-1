@@ -1,0 +1,2 @@
+docker build -t 112 .
+docker run -p 5001:5001 112
